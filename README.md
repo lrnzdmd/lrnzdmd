@@ -18,7 +18,7 @@ My work spans low-level C/C++ systems, game dev, full-stack web applications, Li
 ### Freelance & collaborations
 Open to freelance projects and technical collaborations — web apps, backend/APIs, systems/C++ tooling, game dev, Docker/Linux setups, or security reviews — including unfamiliar codebases and stacks outside the list above.
 
-Contact: [demediolorenzo1@gmail.com](mailto:demediolorenzo1@gmail.com)
+Contact: [lrnzdm@gmail.com](mailto:lrnzdm@gmail.com)
 
 ---
 
